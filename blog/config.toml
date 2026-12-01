@@ -3,7 +3,7 @@ title = "Commonplace Blog"
 compile_sass = false
 build_search_index = false
 generate_feeds = true
-hard_link_static = true
+output_dir = "public"
 feed_filenames = ["atom.xml"]
 
 [markdown.highlighting]
