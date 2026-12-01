@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>404 — {{ config.title }}</title>
+  <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>404</h1>
+    <p>Page not found.</p>
+    <p><a href="{{ get_url(path='@/_index.md') }}">← Back to index</a></p>
+  </main>
+</body>
+</html>

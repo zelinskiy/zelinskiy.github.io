@@ -1,0 +1,13 @@
+base_url = "https://<username>.github.io/blog"
+title = "Commonplace Blog"
+compile_sass = false
+build_search_index = false
+generate_feeds = true
+hard_link_static = true
+feed_filenames = ["atom.xml"]
+
+[markdown.highlighting]
+light_theme = "github-light"
+dark_theme = "github-dark"
+style = "inline"
+extra_grammars = ["lean4.json"]

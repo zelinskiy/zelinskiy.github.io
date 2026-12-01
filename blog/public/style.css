@@ -1,0 +1,40 @@
+body {
+  font-family: "Courier New", Courier, "Liberation Mono", "DejaVu Sans Mono", monospace;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 72ch;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #111;
+  background: #fafafa;
+}
+
+header { margin-bottom: 2rem; }
+h1, h2, h3 { font-weight: bold; margin-top: 1.8rem; }
+a { color: #0044cc; }
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1.5rem 0;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 0.9rem;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+code { font-family: inherit; }
+
+figure {
+    text-align: center;
+}
+
+figcaption {
+    text-align: center;
+    font-style: italic;
+}
