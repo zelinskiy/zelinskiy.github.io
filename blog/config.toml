@@ -1,4 +1,4 @@
-base_url = "https://<username>.github.io/blog"
+base_url = "https://zelinskiy.github.io/blog"
 title = "Commonplace Blog"
 compile_sass = false
 build_search_index = false
